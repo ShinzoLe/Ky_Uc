@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity\\test2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|D:\\unity\\test2\\assets\\script\\phong_em\\minigametrigger_em.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\phong_em\\minigametrigger_em.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|d:\\unity\\test2\\assets\\script\\phong_em\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\phong_em\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|d:\\unity\\test2\\assets\\script\\phong_em\\ui_button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\phong_em\\ui_button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|D:\\unity\\test2\\assets\\script\\invetoryicons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\invetoryicons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|D:\\unity\\test2\\assets\\script\\phong_em\\answerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E26667-EB7F-8872-EB82-3E05F77F3DDC}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\phong_em\\answerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuizManager.cs",
+              "DocumentMoniker": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "ToolTip": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAgwJYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T02:45:35.8Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UI_Button.cs",
+              "DocumentMoniker": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\UI_Button.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Phong_Em\\UI_Button.cs",
+              "ToolTip": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\UI_Button.cs",
+              "RelativeToolTip": "Assets\\Script\\Phong_Em\\UI_Button.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwB0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T03:42:21.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MiniGameTrigger_em.cs",
+              "DocumentMoniker": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\MiniGameTrigger_em.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Phong_Em\\MiniGameTrigger_em.cs",
+              "ToolTip": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\MiniGameTrigger_em.cs",
+              "RelativeToolTip": "Assets\\Script\\Phong_Em\\MiniGameTrigger_em.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAgwFQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:57:02.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvetoryIcons.cs",
+              "DocumentMoniker": "D:\\unity\\test2\\Assets\\Script\\InvetoryIcons.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InvetoryIcons.cs",
+              "ToolTip": "D:\\unity\\test2\\Assets\\Script\\InvetoryIcons.cs",
+              "RelativeToolTip": "Assets\\Script\\InvetoryIcons.cs",
+              "ViewState": "AQIAAIUAAAAAAAAAAAAcwI8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:51:08.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnswerScript.cs",
+              "DocumentMoniker": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\AnswerScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Phong_Em\\AnswerScript.cs",
+              "ToolTip": "D:\\unity\\test2\\Assets\\Script\\Phong_Em\\AnswerScript.cs",
+              "RelativeToolTip": "Assets\\Script\\Phong_Em\\AnswerScript.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T02:54:40.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

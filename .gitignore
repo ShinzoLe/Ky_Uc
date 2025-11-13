@@ -1,0 +1,37 @@
+
+# Các thư mục do Unity tạo
+[Ll]ibrary/
+[Ll]ibrary/*
+[Tt]emp/
+[Tt]emp/*
+[Aa]ssets/AssetStoreTools*
+[Pp]rojectSettings/
+
+# Các tệp log và các tệp tạm thời khác
+[Dd]ebug/
+[Dd]ebugPublic/
+[Tt]race/
+*.log
+*.bak
+*.swp
+
+# Các tệp build
+*.apk
+*.unitypackage
+*.xcodeproj/
+*.xcworkspace/
+
+# Các tệp do Visual Studio và JetBrains Rider tạo
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.sln.docstates
+
+# Các tệp của MacOS
+.DS_Store
+
+# Các tệp của Windows
+Thumbs.db
