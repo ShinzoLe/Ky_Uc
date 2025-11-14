@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{4F201680-0D2D-47CE-7618-A0828AC8D3CF}</ProjectGuid>
+    <ProjectGuid>{F39C632E-0917-F69B-9CC4-8715C2CF57C6}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>UnityEditor.TestRunner</AssemblyName>
@@ -1099,7 +1099,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{FC77F4CB-6997-5196-9552-A494BC1375C9}</Project>
+      <Project>{6B66D08E-5A6C-50B3-FAC4-3DE3B2DCBDCF}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

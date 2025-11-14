@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{AD862D70-EF51-6E06-6EC4-9E1327ECE755}</ProjectGuid>
+    <ProjectGuid>{CD5262C7-E0C9-5BCC-2CFB-6027156386DC}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.InputSystem.ForUI</AssemblyName>
@@ -830,11 +830,11 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.InputSystem.Player.csproj">
-      <Project>{B0ACFBF6-304E-EA96-4622-2FF92CBFFE4A}</Project>
+      <Project>{7B9F7202-6FB5-8DE9-6FEF-CD505BFA0B3C}</Project>
       <Name>Unity.InputSystem.Player</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.Player.csproj">
-      <Project>{94E43A53-6AF1-B6D7-2A9F-13D3CC3481D7}</Project>
+      <Project>{C6DCD6D5-15BF-41DF-C198-1EC41FAD3C5D}</Project>
       <Name>UnityEngine.UI.Player</Name>
     </ProjectReference>
   </ItemGroup>

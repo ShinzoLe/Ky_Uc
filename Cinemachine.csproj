@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{2A8736A6-3E31-DE08-6FE6-B07784264D61}</ProjectGuid>
+    <ProjectGuid>{0DF1A1ED-2B3A-87CE-C1A4-2C5ABBE79C35}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Cinemachine</AssemblyName>
@@ -1032,27 +1032,27 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.Timeline.csproj">
-      <Project>{F7925DD1-8B38-A334-E35A-57A40E9E0202}</Project>
+      <Project>{A6C362AC-7225-5854-8B6D-C0B5C578E282}</Project>
       <Name>Unity.Timeline</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.csproj">
-      <Project>{2B07C511-D97B-E837-A011-4130974FD6B1}</Project>
+      <Project>{C2A95EFD-4D91-2434-AF72-A5BD23F8CEEE}</Project>
       <Name>Unity.RenderPipelines.Core.Runtime</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.RenderPipelines.Universal.Runtime.csproj">
-      <Project>{CDC19CA9-C6F2-ABF9-FAEE-67238CB9FEFB}</Project>
+      <Project>{BC4A5563-66DB-E7B3-B3BA-445CE4D70785}</Project>
       <Name>Unity.RenderPipelines.Universal.Runtime</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{69D6F7F5-05BA-37F4-1ADD-2A342DFE3CCC}</Project>
+      <Project>{51315167-5225-26C4-C5B9-E469C0D03B5B}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.UI.csproj">
-      <Project>{20A669E8-CA00-9C95-C53A-CAE45F18D0C9}</Project>
+      <Project>{E09F0D37-6BE9-BC9A-838C-A2D4CFEBAEDD}</Project>
       <Name>UnityEditor.UI</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.csproj">
-      <Project>{B405CB85-E05D-DD05-FCC9-8683F15E681F}</Project>
+      <Project>{5811576D-6BFA-4A59-14A3-83143EA15012}</Project>
       <Name>UnityEngine.UI</Name>
     </ProjectReference>
   </ItemGroup>

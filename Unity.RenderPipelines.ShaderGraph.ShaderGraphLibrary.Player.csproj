@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{2E1DDA1C-E737-3507-70D2-9B8507D21695}</ProjectGuid>
+    <ProjectGuid>{77F70816-DBE6-7AA4-77E1-7656959F66DF}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary</AssemblyName>
@@ -840,7 +840,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.UI.Player.csproj">
-      <Project>{94E43A53-6AF1-B6D7-2A9F-13D3CC3481D7}</Project>
+      <Project>{C6DCD6D5-15BF-41DF-C198-1EC41FAD3C5D}</Project>
       <Name>UnityEngine.UI.Player</Name>
     </ProjectReference>
   </ItemGroup>

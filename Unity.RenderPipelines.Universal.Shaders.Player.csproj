@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{FD58B379-901E-E6FE-B3B2-9E526E90DFE5}</ProjectGuid>
+    <ProjectGuid>{2018A543-313A-797D-19C0-C0780747C442}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.RenderPipelines.Universal.Shaders</AssemblyName>
@@ -962,7 +962,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.UI.Player.csproj">
-      <Project>{94E43A53-6AF1-B6D7-2A9F-13D3CC3481D7}</Project>
+      <Project>{C6DCD6D5-15BF-41DF-C198-1EC41FAD3C5D}</Project>
       <Name>UnityEngine.UI.Player</Name>
     </ProjectReference>
   </ItemGroup>

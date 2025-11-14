@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{CE10E51A-0A94-4F40-E123-D0F1951FB1D0}</ProjectGuid>
+    <ProjectGuid>{7699034D-EB6A-4991-C193-54FFF83E57C1}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.InputSystem.TestFramework</AssemblyName>
@@ -832,15 +832,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.InputSystem.Player.csproj">
-      <Project>{B0ACFBF6-304E-EA96-4622-2FF92CBFFE4A}</Project>
+      <Project>{7B9F7202-6FB5-8DE9-6FEF-CD505BFA0B3C}</Project>
       <Name>Unity.InputSystem.Player</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.Player.csproj">
-      <Project>{A38B5739-ECAC-7603-80D4-48AE98381956}</Project>
+      <Project>{45F22366-1EED-665B-BF6D-6345CBE4951B}</Project>
       <Name>UnityEngine.TestRunner.Player</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.Player.csproj">
-      <Project>{94E43A53-6AF1-B6D7-2A9F-13D3CC3481D7}</Project>
+      <Project>{C6DCD6D5-15BF-41DF-C198-1EC41FAD3C5D}</Project>
       <Name>UnityEngine.UI.Player</Name>
     </ProjectReference>
   </ItemGroup>

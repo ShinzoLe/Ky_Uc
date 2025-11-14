@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{75791F38-795C-2E1F-6A06-4315B8EF65C9}</ProjectGuid>
+    <ProjectGuid>{C1C7BC3A-CE5A-3B74-2227-9B61555E3488}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.RenderPipelines.Universal.Runtime</AssemblyName>
@@ -1006,27 +1006,27 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.RenderPipelines.Core.Runtime.Player.csproj">
-      <Project>{80F9C901-9F62-F9AA-1F46-BE4319343697}</Project>
+      <Project>{82F3F745-2BF7-BB03-5E55-F12645A51938}</Project>
       <Name>Unity.RenderPipelines.Core.Runtime.Player</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.RenderPipeline.Universal.ShaderLibrary.Player.csproj">
-      <Project>{7C17A80E-D76C-DBD3-8020-8D309AA0FE76}</Project>
+      <Project>{920A33D5-929A-19CF-7AD9-D436F8E5B06E}</Project>
       <Name>Unity.RenderPipeline.Universal.ShaderLibrary.Player</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Mathematics.Player.csproj">
-      <Project>{F3758697-A352-536E-E621-FC56C94BA2D4}</Project>
+      <Project>{4381B1AF-7084-1DBA-D03C-6FC83097E565}</Project>
       <Name>Unity.Mathematics.Player</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Burst.Player.csproj">
-      <Project>{E3756EFE-945C-8377-29CB-AF4079E09030}</Project>
+      <Project>{B8A0AD44-D450-3B8A-B386-26E4E02567B0}</Project>
       <Name>Unity.Burst.Player</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.RenderPipelines.Universal.Config.Runtime.Player.csproj">
-      <Project>{E876A27A-7E3A-C8D2-1DC1-7244D3921BB9}</Project>
+      <Project>{BF8507A1-6B30-A65B-1C56-B12A72DF7CC9}</Project>
       <Name>Unity.RenderPipelines.Universal.Config.Runtime.Player</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.Player.csproj">
-      <Project>{94E43A53-6AF1-B6D7-2A9F-13D3CC3481D7}</Project>
+      <Project>{C6DCD6D5-15BF-41DF-C198-1EC41FAD3C5D}</Project>
       <Name>UnityEngine.UI.Player</Name>
     </ProjectReference>
   </ItemGroup>

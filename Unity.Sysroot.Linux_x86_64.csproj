@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{6798FB9F-A67E-091D-1E87-71BE15846E01}</ProjectGuid>
+    <ProjectGuid>{08259F4D-8393-C73A-8A8F-88261FE69189}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.Sysroot.Linux_x86_64</AssemblyName>
@@ -973,23 +973,23 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.SysrootPackage.Editor.csproj">
-      <Project>{F21567FB-7A02-0CB1-F283-F298EA910F1A}</Project>
+      <Project>{928FB3DD-45D8-87F7-5C6F-0700C8DD470A}</Project>
       <Name>Unity.SysrootPackage.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.UI.csproj">
-      <Project>{20A669E8-CA00-9C95-C53A-CAE45F18D0C9}</Project>
+      <Project>{E09F0D37-6BE9-BC9A-838C-A2D4CFEBAEDD}</Project>
       <Name>UnityEditor.UI</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.csproj">
-      <Project>{B405CB85-E05D-DD05-FCC9-8683F15E681F}</Project>
+      <Project>{5811576D-6BFA-4A59-14A3-83143EA15012}</Project>
       <Name>UnityEngine.UI</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{4F201680-0D2D-47CE-7618-A0828AC8D3CF}</Project>
+      <Project>{F39C632E-0917-F69B-9CC4-8715C2CF57C6}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{FC77F4CB-6997-5196-9552-A494BC1375C9}</Project>
+      <Project>{6B66D08E-5A6C-50B3-FAC4-3DE3B2DCBDCF}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

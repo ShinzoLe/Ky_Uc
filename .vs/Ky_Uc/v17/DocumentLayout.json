@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\Studio\\TreSen_GameFirst\\Ky_Uc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35139172-7CD5-5D8D-BE75-D8174835F1EA}|Assembly-CSharp.csproj|d:\\github\\studio\\tresen_gamefirst\\ky_uc\\assets\\script\\phong_em\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35139172-7CD5-5D8D-BE75-D8174835F1EA}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\phong_em\\quizmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizManager.cs",
+              "DocumentMoniker": "D:\\GitHub\\Studio\\TreSen_GameFirst\\Ky_Uc\\Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "ToolTip": "D:\\GitHub\\Studio\\TreSen_GameFirst\\Ky_Uc\\Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Phong_Em\\QuizManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:22:04.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

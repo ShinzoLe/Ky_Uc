@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace>Packages</RootNamespace>
-    <ProjectGuid>{A7EE1960-FAF0-23D0-F07F-9AE3A9DF510C}</ProjectGuid>
+    <ProjectGuid>{C46C2009-344C-E050-55DC-CE7E0DF71D0A}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.Rider.Editor</AssemblyName>
@@ -981,19 +981,19 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{4F201680-0D2D-47CE-7618-A0828AC8D3CF}</Project>
+      <Project>{F39C632E-0917-F69B-9CC4-8715C2CF57C6}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{FC77F4CB-6997-5196-9552-A494BC1375C9}</Project>
+      <Project>{6B66D08E-5A6C-50B3-FAC4-3DE3B2DCBDCF}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.UI.csproj">
-      <Project>{20A669E8-CA00-9C95-C53A-CAE45F18D0C9}</Project>
+      <Project>{E09F0D37-6BE9-BC9A-838C-A2D4CFEBAEDD}</Project>
       <Name>UnityEditor.UI</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.UI.csproj">
-      <Project>{B405CB85-E05D-DD05-FCC9-8683F15E681F}</Project>
+      <Project>{5811576D-6BFA-4A59-14A3-83143EA15012}</Project>
       <Name>UnityEngine.UI</Name>
     </ProjectReference>
   </ItemGroup>
