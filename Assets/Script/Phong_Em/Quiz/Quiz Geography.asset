@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9308737333e66f34b8b628bd3fa0a57b, type: 3}
+  m_Name: Quiz Geography
+  m_EditorClassIdentifier: 
+  id: 3
+  nameAssignment: "\u0110\u1ECBa l\xFD"
+  quesAndans:
+  - idQues: 0
+    Question: "\u0110\u1EC9nh n\xFAi cao nh\u1EA5t Vi\u1EC7t Nam?"
+    Ans:
+    - Fansipan
+    - "Tam \u0110\u1EA3o"
+    - "B\xE0 \u0110en"
+    - Langbiang
+    corrAns: 1
+  - idQues: 1
+    Question: "\u0110\u1EA1i d\u01B0\u01A1ng n\xE0o l\u1EDBn nh\u1EA5t th\u1EBF gi\u1EDBi?"
+    Ans:
+    - "\u0110\u1EA1i T\xE2y D\u01B0\u01A1ng"
+    - "\u1EA4n \u0110\u1ED9 D\u01B0\u01A1ng"
+    - "Th\xE1i B\xECnh D\u01B0\u01A1ng"
+    - "B\u1EAFc B\u0103ng D\u01B0\u01A1ng"
+    corrAns: 3
+  - idQues: 2
+    Question: "S\xF4ng d\xE0i nh\u1EA5t th\u1EBF gi\u1EDBi?"
+    Ans:
+    - "S\xF4ng Nin"
+    - "S\xF4ng Amazon"
+    - "S\xF4ng Mekong"
+    - "S\xF4ng Mississippi"
+    corrAns: 1
+  - idQues: 3
+    Question: "Sa m\u1EA1c n\xF3ng l\u1EDBn nh\u1EA5t th\u1EBF gi\u1EDBi?"
+    Ans:
+    - Gobi
+    - Sahara
+    - Atacama
+    - Kalahari
+    corrAns: 2

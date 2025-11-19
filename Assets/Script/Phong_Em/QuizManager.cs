@@ -1,59 +1,91 @@
 ﻿using System.Collections;
-using System.Collections.Generic;
+
 using UnityEngine;
 using UnityEngine.UI;
 
 
 public class QuizManager : MonoBehaviour
 {
-    public List<QuesAndAns> QnA;
+    public static QuizManager Instance;
+    public QuizLevel[] Quiz;
     public GameObject[] options;
+    public int currQuiz=0;
     public int currQues;
 
+
+
     public Text QuestionTxt;
+    public Text QuizNameTxt;
     public GameObject QuizPannel;
     public GameObject GoPannel;
 
-    private int totalQues = 0;
-    private int score=0;
-    public Text ScoreTxt;
-   
+    private int totalQuiz = 0;
+    private int score = 0; // dùng để đếm số câu hỏi trong bài tập đã làm, dell bt đặt tên j phù hợp
+    public Text QuizTxt; // này để hiển thị số câu hỏi đã làm ( đặt xong quên não cá vàng) 
+    private int d = 0;
+
     public static int manualCount = 0;
     public static bool isCLick = false;
 
-    public static bool canPlay=false;
+    public static bool canPlay = false;
 
     [SerializeField] private MiniGameTrigger_em miniGameTrigger;
 
     public static bool isExisting = false;
+
+    private void Awake()
+    {
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
     private void Start()
     {
-        totalQues = QnA.Count;
-        manualCount = 0;    
+        totalQuiz = Quiz.Length;
+        manualCount = 0;
         canPlay = false;
-        isExisting= false;
+        isExisting = false;
         isCLick = false;
-        GoPannel.SetActive(false);
+
+
         generateQuestion();
+        GoPannel.SetActive(false);
+
     }
 
     private void Update()
     {
+        //  Debug.Log("is Click "+isCLick);
         if (manualCount >= 4)
         {
             AllowPlayOnce(); // tránh lặp lại liên tục mỗi fame
         }
-        if (score >= 4 )
-        {
-            score = 4;
-            StartCoroutine(ExitMiniGame());
-        }
 
+        //if (currQuiz >= Quiz.Length)
+        //{
+        //    currQuiz = Quiz.Length;
+        //    if (d == 0)
+        //    {
+        //        GameOver();
+        //        d++;
+        //    }
+        //    else return;
+        //}
+
+        // khóa nút khi đã chọn rồi không cho khóa nữa nha cha
         if (isCLick)
         {
-            for (int i = 0; i<options.Length; i++) 
-             options[i].GetComponent<Button>().interactable = false;
-        }else
+            for (int i = 0; i < options.Length; i++)
+                options[i].GetComponent<Button>().interactable = false;
+        }
+        else
         {
             for (int i = 0; i < options.Length; i++)
                 options[i].GetComponent<Button>().interactable = true;
@@ -64,24 +96,31 @@ public class QuizManager : MonoBehaviour
     {
         if (!canPlay && !isExisting)
             canPlay = true;
+
+
     }
 
     IEnumerator ExitMiniGame()
     {
-        yield return new WaitForSeconds(1f);
         canPlay = false;
+        isExisting=true;
+        yield return new WaitForSeconds(2f);
+        Debug.Log("co chay delay over ");
+        GoPannel.SetActive(false);
         miniGameTrigger.ExitMiniGame();
-        
+
     }
     public void correct()
     {
-        isCLick=true;
-        StartCoroutine(LoadNext(1.5f));
+        isCLick = true;
+
+        StartCoroutine(LoadNext(2f));
     }
     IEnumerator LoadNext(float time)
     {
         yield return new WaitForSeconds(time);
-        score ++;
+        score++;
+        //Debug.Log("score: "+score);
         NextQues();
     }
 
@@ -93,37 +132,60 @@ public class QuizManager : MonoBehaviour
 
     IEnumerator LoadGameWrong()
     {
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(1.2f);
 
         QuizPannel.SetActive(false);
         GoPannel.SetActive(true);
 
-        ScoreTxt.text = score + "/" + totalQues;
-        yield return new WaitForSeconds(2f);
-        generateQuestion();
-        QuizPannel.SetActive(true);
+        QuizTxt.text = "Số bài tập đã làm " + currQuiz + "/" + totalQuiz;
+        yield return new WaitForSeconds(1.2f);
         GoPannel.SetActive(false);
+        miniGameTrigger.AnimCloseBook();
+
+        yield return new WaitForSeconds(3f);
+        generateQuestion();
+        miniGameTrigger.AnimOpenBook();
+
+
+        //QuizPannel.SetActive(true);
     }
-     void GameOver()
+    void GameOver()
     {
         QuizPannel.SetActive(false);
+        QuizTxt.text = "Đã hoàn thành " + totalQuiz + "/" + totalQuiz;
         GoPannel.SetActive(true);
-        ScoreTxt.text = score + "/" + totalQues;
-        
+        StartCoroutine(ExitMiniGame());
+
     }
     void SetAns()
     {
         isCLick = false;
-        for (int i = 0; i < options.Length; i++)
+        for (int i = 0; i < Quiz.Length; i++)
         {
-            options[i].GetComponent<AnswerScript>().isCorrect = false;
-            options[i].GetComponent<Image>().color = new Color32(60,60,60,255);
-            
-            options[i].transform.GetComponentInChildren<Text>().text = QnA[currQues].Ans[i];
-            
-            if (QnA[currQues].corrAns == i + 1)
+            if (currQuiz == Quiz[i].id) // tìm bài tập hiện tại
             {
-                options[i].GetComponent<AnswerScript>().isCorrect = true;
+                foreach (var item in Quiz[i].quesAndans) // tìm câu hỏi của bài tập hiện tại
+                {
+                    if (currQues == item.idQues)
+                    {
+                        for (int j = 0; j < options.Length; j++)
+                        {
+
+                            options[j].GetComponent<AnswerScript>().isCorrect = false;
+                            // options[j].GetComponent<Image>().color = new Color32(60, 60, 60, 0);
+                            options[j].GetComponentInChildren<Text>().color = new Color32(255, 255, 255, 255);
+
+                            options[j].transform.GetComponentInChildren<Text>().text = Quiz[currQuiz].quesAndans[currQues].Ans[j];
+
+                            if (Quiz[currQuiz].quesAndans[currQues].corrAns == j + 1)
+                            {
+                                options[j].GetComponent<AnswerScript>().isCorrect = true;
+                            }
+                        }
+
+                    }
+
+                }
             }
         }
     }
@@ -131,28 +193,60 @@ public class QuizManager : MonoBehaviour
 
     void NextQues()
     {
-        if (currQues < 4)
+        if (currQuiz < Quiz.Length)
         {
-            currQues++;
-            if(currQues >= 4) return;
-            QuestionTxt.text = QnA[currQues].Question;
+            NextQuiz();
 
+
+
+            if (score <= Quiz[currQuiz].quesAndans.Length)
+            {
+                currQues = score;
+            }
+            QuestionTxt.text = Quiz[currQuiz].quesAndans[currQues].Question;
+            QuizNameTxt.text = Quiz[currQuiz].nameAssignment;
             SetAns();
+        }
+
+
+    }
+
+    void NextQuiz()
+    {
+        if (score >= 4)
+        {
+            score = 0;
+            currQuiz++;
+            StartCoroutine(AnimLoadNextQuiz(3f));
+        }
+        else return;
+
+    }
+
+    IEnumerator AnimLoadNextQuiz(float delay)
+    {
+        if (currQuiz >= Quiz.Length)
+        {
+            GameOver();
         }
         else
         {
-            GameOver();
+            QuizPannel.SetActive(false);
+            miniGameTrigger.AnimCloseBook();
+            yield return new WaitForSeconds(delay);
+            miniGameTrigger.AnimOpenBook();
         }
     }
 
     void generateQuestion()
     {
-        currQues = 0;
-        score = 0;
-        QuestionTxt.text = QnA[currQues].Question;
 
+        currQuiz = 0;
+        score = 0;
+        currQues = 0;
+        QuestionTxt.text = Quiz[currQuiz].quesAndans[currQues].Question;
+        QuizNameTxt.text = Quiz[currQuiz].nameAssignment;
         SetAns();
 
-        // QnA.RemoveAt(currQues);
     }
 }

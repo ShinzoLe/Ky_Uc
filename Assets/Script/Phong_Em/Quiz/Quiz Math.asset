@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9308737333e66f34b8b628bd3fa0a57b, type: 3}
+  m_Name: Quiz Math
+  m_EditorClassIdentifier: 
+  id: 0
+  nameAssignment: "To\xE1n"
+  quesAndans:
+  - idQues: 0
+    Question: 503 - 198 = ?
+    Ans:
+    - 305
+    - 405
+    - 315
+    - 205
+    corrAns: 1
+  - idQues: 1
+    Question: 5(x + 2) = 35
+    Ans:
+    - x = 5
+    - 'x = 7 '
+    - x = 6.6
+    - x = 25
+    corrAns: 1
+  - idQues: 2
+    Question: "t\xEDnh gi\xE1 tr\u1ECB c\u1EE7a 5 giai th\u1EEBa (5!)"
+    Ans:
+    - 15
+    - 60
+    - 120
+    - 20
+    corrAns: 3
+  - idQues: 3
+    Question: "T\xECm h\u1EC7 s\u1ED1 g\xF3c c\u1EE7a \u0111\u01B0\u1EDDng th\u1EB3ng
+      \u0111i qua hai \u0111i\u1EC3m A(1, 2) v\xE0 B(3, 8)."
+    Ans:
+    - 1/3
+    - 2
+    - 3
+    - 5
+    corrAns: 3

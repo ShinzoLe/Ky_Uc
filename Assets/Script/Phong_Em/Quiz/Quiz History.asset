@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9308737333e66f34b8b628bd3fa0a57b, type: 3}
+  m_Name: Quiz History
+  m_EditorClassIdentifier: 
+  id: 2
+  nameAssignment: "L\u1ECBch s\u1EED"
+  quesAndans:
+  - idQues: 0
+    Question: "Nh\xE0 n\u01B0\u1EDBc \u0111\u1EA7u ti\xEAn c\u1EE7a Vi\u1EC7t Nam?"
+    Ans:
+    - "\xC2u L\u1EA1c"
+    - "V\u0103n Lang"
+    - "\u0110\u1EA1i C\u1ED3 Vi\u1EC7t"
+    - "V\u1EA1n Xu\xE2n"
+    corrAns: 2
+  - idQues: 1
+    Question: "Th\xE0nh t\u1EF1u v\u0103n h\xF3a n\u1ED5i b\u1EADt th\u1EDDi L\xFD
+      - Tr\u1EA7n?"
+    Ans:
+    - "Ra \u0111\u1EDDi ch\u1EEF N\xF4m"
+    - "Ra \u0111\u1EDDi ch\u1EEF Qu\u1ED1c ng\u1EEF"
+    - "Cung \u0111\xECnh Hu\u1EBF"
+    - "Ho\xE0ng th\xE0nh Th\u0103ng Long"
+    corrAns: 1
+  - idQues: 2
+    Question: "Phong tr\xE0o Ph\u1EE5c h\u01B0ng b\u1EAFt \u0111\u1EA7u \u1EDF \u0111\xE2u?"
+    Ans:
+    - "Ph\xE1p"
+    - Anh
+    - "T\xE2y Ban Nha"
+    - "\xDD"
+    corrAns: 4
+  - idQues: 3
+    Question: " Chi\u1EBFn d\u1ECBch k\u1EBFt th\xFAc kh\xE1ng chi\u1EBFn ch\u1ED1ng
+      M\u1EF9?"
+    Ans:
+    - "\u0110i\u1EC7n Bi\xEAn Ph\u1EE7 (1954)"
+    - "B. M\u1EADu Th\xE2n (1968)"
+    - "C. H\u1ED3 Ch\xED Minh (1975) "
+    - "D. \u0110i\u1EC7n Bi\xEAn Ph\u1EE7 tr\xEAn kh\xF4ng (1972)"
+    corrAns: 3

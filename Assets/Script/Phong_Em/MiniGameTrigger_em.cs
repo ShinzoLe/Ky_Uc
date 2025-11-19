@@ -7,6 +7,7 @@ public class MiniGameTrigger_em : MonoBehaviour
 {
     [SerializeField] private GameObject annoucedText;
     [SerializeField] private GameObject miniGame;
+    //  [SerializeField] private GameObject GoPanel;
 
     public GameObject player;
     private PlayerInput playerInput;
@@ -14,8 +15,12 @@ public class MiniGameTrigger_em : MonoBehaviour
     public bool inMiniGame;
     public bool hasEntered = false;
     private bool uiShown = false;
-    private Animator anim;
+    public Animator anim;
 
+    public GameObject virtualCam;
+    public GameObject fpsCam;
+
+ 
     private void Awake()
     {
         player = GameObject.Find("Player");
@@ -26,6 +31,8 @@ public class MiniGameTrigger_em : MonoBehaviour
     void Start()
     {
         annoucedText.SetActive(false);
+        fpsCam.SetActive(true);
+        virtualCam.SetActive(false);
     }
 
 
@@ -35,19 +42,17 @@ public class MiniGameTrigger_em : MonoBehaviour
         {
             if (!QuizManager.canPlay)
             {
-               // Debug.Log(QuizManager.canPlay);
+                // Debug.Log(QuizManager.canPlay);
                 annoucedText.SetActive(true);
             }
             else if (QuizManager.canPlay)
             {
                 {
                     player.GetComponent<raycheck>().enabled = false;
-                    anim.SetTrigger("open");
-                    if (!hasEntered && anim.GetCurrentAnimatorStateInfo(0).normalizedTime > 1)
-                    {
+             
+                   
                         inMiniGame = true;
                         EnterMiniGame();
-                    }
                 }
             }
 
@@ -59,9 +64,18 @@ public class MiniGameTrigger_em : MonoBehaviour
         if (hasEntered)
         {
             inMiniGame = false;
-            ExitMiniGame();
-         
+           
+
         }
+    }
+
+    public void AnimOpenBook()
+    {
+        anim.SetTrigger("open");
+    }
+    public void AnimCloseBook()
+    {
+        anim.SetTrigger("close");
     }
 
     public void EnterMiniGame()
@@ -75,14 +89,27 @@ public class MiniGameTrigger_em : MonoBehaviour
         // Không cho chuột điều khiển nhìn + NGĂN StarterAssets tự khoá chuột lại
         starterInput.cursorInputForLook = false;
         Cursor.visible = true;
-      //  Debug.Log("có vào game r ");
+        //  Debug.Log("có vào game r ");
         Cursor.lockState = CursorLockMode.None;
-        StartCoroutine(LoadUI());
+        AnimOpenBook();
+        //StartCoroutine(LoadUI());
     }
-    // có sử dụng trong invoke kìa cha ơi quên quài
-    IEnumerator LoadUI()
+
+    
+
+    public void VirtualCamera()
     {
-        yield return new WaitForSeconds(2f);
+         fpsCam.SetActive(false);
+         virtualCam.SetActive(true);
+    }
+    public void FpsCamera()
+    {
+         virtualCam.SetActive(false);
+         fpsCam.SetActive(true);
+    }
+
+    public void UIEnable()
+    {
         if (!uiShown)
         {
             miniGame.SetActive(true);
@@ -90,6 +117,32 @@ public class MiniGameTrigger_em : MonoBehaviour
             uiShown = true;
         }
     }
+
+    public void UIDisable()
+    {
+        if (uiShown)
+        {
+            miniGame.SetActive(false);
+            // GoPanel.SetActive(false);
+            uiShown = false;
+        }
+    }
+    //IEnumerator LoadUI()
+    //{
+    //       anim.SetTrigger("open");
+      
+    //        fpsCam.SetActive(false);
+    //        virtualCam.SetActive(true);
+        
+    //    yield return new WaitForSeconds(2.5f);
+    //    if (!uiShown)
+    //    {
+    //        miniGame.SetActive(true);
+    //        //Debug.Log("mini game phong em");
+    //        uiShown = true;
+    //    }
+        
+    //}
 
     public void ExitMiniGame()
     {
@@ -104,20 +157,31 @@ public class MiniGameTrigger_em : MonoBehaviour
 
         Cursor.visible = false;
         Cursor.lockState = CursorLockMode.Locked;
-        Debug.Log("vào exit game r ");
+        //Debug.Log("vào exit game r ");
         GetComponent<BoxCollider>().enabled = false;
-        StartCoroutine(DisableUI());
-        anim.SetTrigger("close");
-    }
-    IEnumerator DisableUI()
-    {
-        yield return new WaitForSeconds(1);
 
-        if (uiShown)
-        {
-            miniGame.SetActive(false);
-            uiShown = false;
-        }
+        AnimCloseBook();
+        
     }
+
+    
+    //IEnumerator DisableUI()
+    //{
+    //    yield return new WaitForSeconds(1);
+
+    //    if (uiShown)
+    //    {
+    //        miniGame.SetActive(false);
+    //        // GoPanel.SetActive(false);
+    //        uiShown = false;
+    //    }
+
+
+    //    virtualCam.SetActive(false);
+    //    fpsCam.SetActive(true);
+
+    //    yield return new WaitForSeconds(1);
+    //    anim.SetTrigger("close");
+    //}
 }
 

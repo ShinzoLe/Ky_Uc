@@ -50,6 +50,8 @@ public class InvetoryIcons : MonoBehaviour
            //Debug.Log("co vao phong me r");
             UnlockVisual();
         }
+
+        //  kiểm tra mini game phòng mẹ
         else if (triggerMiniGame != null)
         {
 
@@ -62,6 +64,8 @@ public class InvetoryIcons : MonoBehaviour
                 UnlockVisual();
             }
         }
+
+        //  kiểm tra mini game phòng em 
         else if (triggerMiniGameBro != null)
         {
 
@@ -99,7 +103,7 @@ public class InvetoryIcons : MonoBehaviour
                     if (roomBro)
                     {
                         QuizManager.manualCount++;
-                        Debug.Log(QuizManager.manualCount);
+                        //Debug.Log(QuizManager.manualCount);
                     }
                 }
             }

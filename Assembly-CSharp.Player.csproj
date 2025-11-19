@@ -84,6 +84,7 @@
     <Compile Include="Assets\Script\Pickups.cs" />
     <Compile Include="Assets\StarterAssets\Mobile\Scripts\Utilities\MobileDisableAutoSwitchControls.cs" />
     <Compile Include="Assets\Script\Phong_Me\MiniGameTrigger.cs" />
+    <Compile Include="Assets\Script\Phong_Em\QuizLevel.cs" />
     <Compile Include="Assets\StarterAssets\FirstPersonController\Scripts\FirstPersonController.cs" />
     <Compile Include="Assets\StarterAssets\InputSystem\StarterAssetsInputs.cs" />
     <Compile Include="Assets\Script\Phong_Me\RecipeScript.cs" />

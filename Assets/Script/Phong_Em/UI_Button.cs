@@ -21,7 +21,7 @@ public class UI_Button : MonoBehaviour, IPointerEnterHandler, IPointerExitHandle
 
     void Start()
     {
-        GetComponent<Image>().color = startColor;
+        GetComponentInChildren<Text>().color = startColor;
     }
 
     // Update is called once per frame
@@ -30,11 +30,11 @@ public class UI_Button : MonoBehaviour, IPointerEnterHandler, IPointerExitHandle
         if(QuizManager.isCLick) return;
         if (isPointer )
         {
-            GetComponent<Image>().color = enterColor;
+            GetComponentInChildren<Text>().color = enterColor;
         }
         else if (!isPointer )
         {
-            GetComponent<Image>().color = startColor;
+            GetComponentInChildren<Text>().color = startColor;
         }
     }
 

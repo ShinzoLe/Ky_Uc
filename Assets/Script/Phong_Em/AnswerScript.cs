@@ -14,28 +14,28 @@ public class AnswerScript : MonoBehaviour
     public void Answer()
     {
        
-        Debug.Log("da vao");
+      //  Debug.Log("da vao");
         if (isCorrect)
         {
-            
-            GetComponent<Image>().color= new Color32(0,255,0,255);
-            Debug.Log("Đúng r");
-     
+
+            // hiện màu xanh
+            GetComponentInChildren<Text>().color = new Color32(0, 255, 0, 255);
+
+              // Debug.Log("Đúng r");
+
             quizManager.correct();
+         
         }
         else
         {
-            
-            GetComponent<Image>().color = new Color32(255, 0, 0, 255);
-            Debug.Log("Sai r");
+            // hiện màu đỏ
+            GetComponentInChildren<Text>().color = new Color32(255, 0, 0, 255);
+           // Debug.Log("Sai r");
 
             quizManager.wrong();
         }
     }
 
-    IEnumerator Delay(float time)
-    {
-        yield return new WaitForSeconds(time);  
-    }
+   
 
 }
